@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Transparompt</string>
+
+    <string name="home_kicker">TRANSPAROMPT</string>
+    <string name="home_title">悬浮提词器</string>
+    <string name="home_subtitle">把台词浮在任何应用之上 —— 透明、可拖动、自动下滑。</string>
+
+    <string name="permission_title">还需要悬浮窗权限</string>
+    <string name="permission_body">授权后，提词内容才能显示在其他应用的上层。</string>
+    <string name="permission_action">去授权</string>
+
+    <string name="section_content">提词内容</string>
+    <string name="content_hint">在这里输入或粘贴你的台词…</string>
+    <string name="content_helper">支持多行文本，悬浮窗内可随时点击铅笔修改</string>
+    <string name="content_counter">%1$d 字</string>
+    <string name="default_content">你好，我是 Transparompt。\n\n在下方输入或粘贴你的台词，调好字号、颜色与下滑速度，然后启动悬浮提词。\n\n悬浮窗里可以拖动左上角的把手移动位置、上下滑动手动查看，点击播放按钮开始或暂停自动下滑。</string>
+
+    <string name="section_appearance">外观</string>
+    <string name="preview_text">预览 · 让表达更从容</string>
+    <string name="label_font_size">字号</string>
+    <string name="value_font_size">%1$d sp</string>
+    <string name="label_text_color">文字颜色</string>
+    <string name="custom_color">自定义颜色</string>
+    <string name="label_bg_opacity">悬浮窗背景</string>
+    <string name="value_bg_opacity">%1$d%%</string>
+    <string name="label_mirror">镜像文字</string>
+    <string name="desc_mirror">适用于提词器玻璃反光阅读</string>
+
+    <string name="section_scroll">自动下滑</string>
+    <string name="label_speed">下滑速度</string>
+    <string name="value_speed_manual">手动</string>
+    <string name="value_speed">%1$d dp/s</string>
+    <string name="speed_helper">0 为手动滑动，越往右速度越快；悬浮窗内仍可随时手动拖动。</string>
+
+    <string name="section_launch">开始提词</string>
+    <string name="status_running">● 悬浮提词运行中</string>
+    <string name="label_auto_minimize">启动后自动收起应用</string>
+    <string name="desc_auto_minimize">方便直接切换到相机或直播应用</string>
+    <string name="start_button">启动悬浮提词</string>
+    <string name="restart_button">重新启动悬浮提词</string>
+    <string name="stop_button">停止悬浮提词</string>
+    <string name="launch_hint">悬浮窗会显示在其他应用上层，拖动左上角把手即可移动。</string>
+
+    <string name="section_usage">使用说明</string>
+    <string name="usage_number_1" translatable="false">01</string>
+    <string name="usage_number_2" translatable="false">02</string>
+    <string name="usage_number_3" translatable="false">03</string>
+    <string name="usage_step_1">输入台词，并调整字号、颜色与下滑速度。</string>
+    <string name="usage_step_2">授予悬浮窗权限，点击启动。</string>
+    <string name="usage_step_3">在悬浮窗中滑动、暂停/继续，或点击铅笔编辑内容。</string>
+    <string name="footer">Transparompt · 专注表达</string>
+
+    <string name="snack_permission_granted">悬浮窗权限已授予</string>
+    <string name="snack_permission_needed">请先在系统设置中允许悬浮窗权限</string>
+    <string name="snack_started">悬浮窗已启动，切换到其他应用即可使用</string>
+    <string name="snack_notification_denied">通知权限未授予，后台提词仍可正常使用</string>
+    <string name="snack_stopped">已停止悬浮提词</string>
+    <string name="action_minimize">收起应用</string>
+    <string name="error_empty_content">请先输入提词内容</string>
+    <string name="error_no_overlay">未获得悬浮窗权限</string>
+    <string name="error_overlay_failed">悬浮窗启动失败，请检查悬浮窗权限</string>
+
+    <string name="overlay_play">开始自动下滑</string>
+    <string name="overlay_pause">暂停自动下滑</string>
+    <string name="overlay_edit">编辑内容</string>
+    <string name="overlay_close">关闭悬浮窗</string>
+    <string name="overlay_drag">拖动悬浮窗</string>
+    <string name="overlay_speed_zero">自动下滑速度为 0，请在应用内调高速度</string>
+    <string name="overlay_nothing_to_scroll">内容未超出悬浮窗，无需自动下滑</string>
+    <string name="overlay_empty">（暂无提词内容）</string>
+
+    <string name="editor_title">编辑提词内容</string>
+    <string name="editor_hint">输入要提示的内容…</string>
+    <string name="editor_cancel">取消</string>
+    <string name="editor_save">保存</string>
+
+    <string name="notification_channel_name">悬浮提词</string>
+    <string name="notification_channel_desc">保持悬浮提词窗口运行</string>
+    <string name="notification_title">Transparompt 悬浮提词中</string>
+    <string name="notification_text">点击返回应用，或在这里停止提词</string>
+    <string name="notification_stop">停止</string>
+
+    <string name="custom_color_title">自定义文字颜色</string>
+    <string name="color_hue">色相</string>
+    <string name="color_saturation">饱和度</string>
+    <string name="color_brightness">亮度</string>
+    <string name="dialog_confirm">确定</string>
+    <string name="dialog_cancel">取消</string>
+</resources>
